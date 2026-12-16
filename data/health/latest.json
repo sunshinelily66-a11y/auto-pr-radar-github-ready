@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T00:57:30.253764+08:00",
+  "checked_at": "2026-12-16T18:15:39.503094+08:00",
   "sources": [
     {
       "source_id": "cada",
@@ -13,7 +13,7 @@
       "candidate_links": 20,
       "keyword_hits": 69,
       "latest_visible_date": "2026-03-09",
-      "elapsed_ms": 1570,
+      "elapsed_ms": 3242,
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1881,
+      "elapsed_ms": 2445,
       "error": ""
     },
     {
@@ -43,7 +43,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2379,
+      "elapsed_ms": 2006,
       "error": ""
     },
     {
@@ -58,7 +58,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 450,
+      "elapsed_ms": 152,
       "error": ""
     },
     {
@@ -70,10 +70,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 7,
-      "keyword_hits": 12,
-      "latest_visible_date": null,
-      "elapsed_ms": 5522,
+      "candidate_links": 8,
+      "keyword_hits": 13,
+      "latest_visible_date": "2026-12-15",
+      "elapsed_ms": 3082,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1374,
+      "elapsed_ms": 858,
       "error": ""
     },
     {
@@ -103,7 +103,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1320,
+      "elapsed_ms": 1097,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2241,
+      "elapsed_ms": 2074,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1570,
+      "elapsed_ms": 1662,
       "error": ""
     },
     {
@@ -145,10 +145,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 18,
-      "keyword_hits": 24,
+      "candidate_links": 16,
+      "keyword_hits": 22,
       "latest_visible_date": null,
-      "elapsed_ms": 1665,
+      "elapsed_ms": 2463,
       "error": ""
     },
     {
@@ -163,7 +163,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2938,
+      "elapsed_ms": 4490,
       "error": ""
     },
     {
@@ -178,7 +178,7 @@
       "candidate_links": 1,
       "keyword_hits": 1,
       "latest_visible_date": null,
-      "elapsed_ms": 2249,
+      "elapsed_ms": 1884,
       "error": ""
     },
     {
@@ -193,7 +193,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2456,
+      "elapsed_ms": 2121,
       "error": ""
     },
     {
@@ -208,7 +208,7 @@
       "candidate_links": 1,
       "keyword_hits": 1,
       "latest_visible_date": null,
-      "elapsed_ms": 1902,
+      "elapsed_ms": 2585,
       "error": ""
     },
     {
@@ -223,7 +223,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 3810,
+      "elapsed_ms": 2691,
       "error": "request failed"
     },
     {
@@ -238,7 +238,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 15272,
+      "elapsed_ms": 15278,
       "error": "request failed"
     },
     {
@@ -253,7 +253,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1726,
+      "elapsed_ms": 3295,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2328,
+      "elapsed_ms": 3698,
       "error": "request failed"
     },
     {
@@ -283,7 +283,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 14301,
+      "elapsed_ms": 14409,
       "error": "request failed"
     },
     {
@@ -298,7 +298,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 28271,
+      "elapsed_ms": 28508,
       "error": "request failed"
     },
     {
@@ -313,7 +313,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 309,
+      "elapsed_ms": 257,
       "error": "request failed"
     },
     {
@@ -328,7 +328,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 308,
+      "elapsed_ms": 489,
       "error": "request failed"
     },
     {
@@ -343,7 +343,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 198,
+      "elapsed_ms": 199,
       "error": "request failed"
     },
     {
@@ -358,7 +358,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 4515,
+      "elapsed_ms": 1827,
       "error": "request failed"
     },
     {
@@ -373,7 +373,7 @@
       "candidate_links": 4,
       "keyword_hits": 4,
       "latest_visible_date": null,
-      "elapsed_ms": 2066,
+      "elapsed_ms": 1621,
       "error": ""
     },
     {
@@ -388,7 +388,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 112754,
+      "elapsed_ms": 15094,
       "error": "request failed"
     },
     {
@@ -402,8 +402,8 @@
       "robots": "allowed",
       "candidate_links": 6,
       "keyword_hits": 8,
-      "latest_visible_date": "2026-12-14",
-      "elapsed_ms": 2197,
+      "latest_visible_date": "2026-12-16",
+      "elapsed_ms": 2190,
       "error": ""
     },
     {
@@ -418,7 +418,7 @@
       "candidate_links": 14,
       "keyword_hits": 19,
       "latest_visible_date": null,
-      "elapsed_ms": 2035,
+      "elapsed_ms": 1152,
       "error": ""
     },
     {
@@ -433,7 +433,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 868,
+      "elapsed_ms": 1617,
       "error": ""
     },
     {
@@ -448,7 +448,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 188,
+      "elapsed_ms": 140,
       "error": "request failed"
     },
     {
@@ -457,13 +457,13 @@
       "category": "competitor",
       "source_level": "S",
       "url": "https://www.press.bmwgroup.com/global",
-      "status": "ok",
+      "status": "empty",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 1,
-      "keyword_hits": 1,
+      "candidate_links": 0,
+      "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2108,
+      "elapsed_ms": 1763,
       "error": ""
     },
     {
@@ -478,7 +478,7 @@
       "candidate_links": 1,
       "keyword_hits": 1,
       "latest_visible_date": null,
-      "elapsed_ms": 321,
+      "elapsed_ms": 507,
       "error": ""
     },
     {
@@ -493,7 +493,7 @@
       "candidate_links": 20,
       "keyword_hits": 27,
       "latest_visible_date": null,
-      "elapsed_ms": 1782,
+      "elapsed_ms": 1465,
       "error": ""
     },
     {
@@ -506,9 +506,9 @@
       "http_status": 200,
       "robots": "allowed",
       "candidate_links": 20,
-      "keyword_hits": 71,
+      "keyword_hits": 66,
       "latest_visible_date": null,
-      "elapsed_ms": 894,
+      "elapsed_ms": 589,
       "error": ""
     },
     {
@@ -523,7 +523,7 @@
       "candidate_links": 10,
       "keyword_hits": 10,
       "latest_visible_date": null,
-      "elapsed_ms": 667,
+      "elapsed_ms": 341,
       "error": ""
     },
     {
@@ -538,7 +538,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 421,
+      "elapsed_ms": 1188,
       "error": "request failed"
     },
     {
@@ -553,7 +553,7 @@
       "candidate_links": 2,
       "keyword_hits": 2,
       "latest_visible_date": null,
-      "elapsed_ms": 1670,
+      "elapsed_ms": 944,
       "error": ""
     },
     {
@@ -568,7 +568,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 173,
+      "elapsed_ms": 80,
       "error": "request failed"
     },
     {
@@ -583,7 +583,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 14146,
+      "elapsed_ms": 14096,
       "error": "request failed"
     },
     {
@@ -598,7 +598,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 403,
+      "elapsed_ms": 197,
       "error": ""
     },
     {
@@ -613,7 +613,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 143,
+      "elapsed_ms": 88,
       "error": "request failed"
     },
     {
@@ -626,9 +626,9 @@
       "http_status": 200,
       "robots": "allowed",
       "candidate_links": 20,
-      "keyword_hits": 26,
+      "keyword_hits": 27,
       "latest_visible_date": null,
-      "elapsed_ms": 183,
+      "elapsed_ms": 135,
       "error": ""
     },
     {
@@ -641,9 +641,9 @@
       "http_status": 200,
       "robots": "allowed",
       "candidate_links": 20,
-      "keyword_hits": 57,
+      "keyword_hits": 56,
       "latest_visible_date": null,
-      "elapsed_ms": 210,
+      "elapsed_ms": 205,
       "error": ""
     },
     {
@@ -658,7 +658,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2436,
+      "elapsed_ms": 6392,
       "error": ""
     },
     {
@@ -673,7 +673,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 909,
+      "elapsed_ms": 1413,
       "error": ""
     },
     {
@@ -688,7 +688,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 3702,
+      "elapsed_ms": 4175,
       "error": ""
     },
     {
@@ -703,7 +703,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 1483,
+      "elapsed_ms": 1862,
       "error": "request failed"
     },
     {
@@ -716,9 +716,9 @@
       "http_status": 200,
       "robots": "allowed",
       "candidate_links": 20,
-      "keyword_hits": 108,
+      "keyword_hits": 66,
       "latest_visible_date": null,
-      "elapsed_ms": 2140,
+      "elapsed_ms": 1861,
       "error": ""
     },
     {
@@ -733,7 +733,7 @@
       "candidate_links": 20,
       "keyword_hits": 20,
       "latest_visible_date": null,
-      "elapsed_ms": 2418,
+      "elapsed_ms": 3300,
       "error": ""
     },
     {
@@ -745,10 +745,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 14,
-      "keyword_hits": 17,
+      "candidate_links": 15,
+      "keyword_hits": 19,
       "latest_visible_date": null,
-      "elapsed_ms": 1098,
+      "elapsed_ms": 2362,
       "error": ""
     },
     {
@@ -760,10 +760,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 12,
-      "keyword_hits": 17,
+      "candidate_links": 13,
+      "keyword_hits": 19,
       "latest_visible_date": null,
-      "elapsed_ms": 2510,
+      "elapsed_ms": 7237,
       "error": ""
     },
     {
@@ -778,7 +778,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 3290,
+      "elapsed_ms": 3019,
       "error": ""
     },
     {
@@ -790,10 +790,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 3,
-      "keyword_hits": 3,
+      "candidate_links": 2,
+      "keyword_hits": 2,
       "latest_visible_date": null,
-      "elapsed_ms": 2306,
+      "elapsed_ms": 3602,
       "error": ""
     },
     {
@@ -806,9 +806,9 @@
       "http_status": 200,
       "robots": "allowed",
       "candidate_links": 14,
-      "keyword_hits": 54,
+      "keyword_hits": 44,
       "latest_visible_date": null,
-      "elapsed_ms": 2099,
+      "elapsed_ms": 2401,
       "error": ""
     },
     {
@@ -820,10 +820,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 12,
-      "keyword_hits": 13,
+      "candidate_links": 11,
+      "keyword_hits": 12,
       "latest_visible_date": "2026-12-11",
-      "elapsed_ms": 1926,
+      "elapsed_ms": 2937,
       "error": ""
     },
     {
@@ -835,10 +835,10 @@
       "status": "ok",
       "http_status": 200,
       "robots": "allowed",
-      "candidate_links": 10,
-      "keyword_hits": 13,
+      "candidate_links": 9,
+      "keyword_hits": 11,
       "latest_visible_date": null,
-      "elapsed_ms": 1054,
+      "elapsed_ms": 1087,
       "error": ""
     },
     {
@@ -853,7 +853,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2496,
+      "elapsed_ms": 1514,
       "error": "request failed"
     },
     {
@@ -868,7 +868,7 @@
       "candidate_links": 12,
       "keyword_hits": 27,
       "latest_visible_date": null,
-      "elapsed_ms": 9147,
+      "elapsed_ms": 5770,
       "error": ""
     },
     {
@@ -883,7 +883,7 @@
       "candidate_links": 12,
       "keyword_hits": 22,
       "latest_visible_date": "2026-10-09",
-      "elapsed_ms": 1288,
+      "elapsed_ms": 1513,
       "error": ""
     },
     {
@@ -898,7 +898,7 @@
       "candidate_links": 20,
       "keyword_hits": 150,
       "latest_visible_date": null,
-      "elapsed_ms": 1444,
+      "elapsed_ms": 870,
       "error": ""
     },
     {
@@ -913,7 +913,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 109,
+      "elapsed_ms": 185,
       "error": "request failed"
     },
     {
@@ -928,7 +928,7 @@
       "candidate_links": 0,
       "keyword_hits": 0,
       "latest_visible_date": null,
-      "elapsed_ms": 2519,
+      "elapsed_ms": 3610,
       "error": ""
     }
   ]
